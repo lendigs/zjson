@@ -1,0 +1,40 @@
+# Zig build and cache outputs
+.zig-cache/
+zig-cache/
+zig-out/
+zig-pkg/
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Environment and secrets
+.env
+.env.*
+
+# Temporary files and logs
+*.tmp
+*.bak
+*.log
+*.swp
+*.swo
+*~
+
+# Benchmark scratch outputs
+benchmarks/*.out
+benchmarks/*.csv
+
+# External test suites
+JSONTestSuite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
